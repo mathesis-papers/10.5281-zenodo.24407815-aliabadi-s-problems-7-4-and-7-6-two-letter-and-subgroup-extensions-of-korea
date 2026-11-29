@@ -1,11 +1,11 @@
 {
-  "schema": "mathesis.materials.v1",
-  "work": "aliabadi-2605-16478v2-problem-7-6",
-  "version": 3,
-  "repository_url": "https://github.com/mathesis-papers/aliabadi-2605-16478v2-problem-7-6",
-  "site_url": "https://papers.trureturing.org/aliabadi-2605-16478v2-problem-7-6/",
   "doi": "10.5281/zenodo.24407816",
   "reading": {},
+  "repository_url": "https://github.com/mathesis-papers/aliabadi-2605-16478v2-problem-7-6",
+  "schema": "mathesis.materials.v1",
+  "site_url": "https://papers.trureturing.org/aliabadi-2605-16478v2-problem-7-6/",
   "slides": [],
-  "visualizations": []
+  "version": 3,
+  "visualizations": [],
+  "work": "aliabadi-2605-16478v2-problem-7-6"
 }
